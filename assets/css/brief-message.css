@@ -1,5 +1,7 @@
 /**
  * Brief message styles — CursorSites shared pattern.
+ * Canonical source: cursor-sites-shared/ui/brief-message.css
+ * Override per project with CSS variables on :root or a parent selector.
  */
 .brief-message {
   --brief-msg-z-index: 600;
